@@ -1,8 +1,8 @@
 ---
 include:
-  - component: $CI_YAMLLINT@1.0.0
+  - component: $CI_YAMLLINT@1.1.0
     inputs:
       stage: test
       scope: changed
       allow_failure: true
-  - component: $CI_OPEN_CODE_REVIEW@1.2.0
+  - component: $CI_OPEN_CODE_REVIEW@1.3.0
